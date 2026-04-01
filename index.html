@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samy Merabia — Portfolio BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#accueil" class="nav-logo">sm<span>.</span>dev</a>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="accueil" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-tag"><span class="dot"></span> Disponible pour alternance / stage</p>
+      <h1>Samy <span>Merabia</span></h1>
+      <p class="hero-subtitle">Étudiant BTS SIO <span class="mono">SISR</span> — Administration Réseaux & Systèmes</p>
+      <p class="hero-desc">
+        Passionné par les infrastructures IT, la virtualisation et la sécurité réseau.
+        J'apprends, je teste, je documente.
+      </p>
+      <div class="hero-actions">
+        <a href="#projets" class="btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn-ghost">Me contacter</a>
+      </div>
+      <div class="hero-terminal">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">bash — samy@homelab</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="t-prompt">samy@homelab:~$</span> <span class="t-cmd" id="typed-cmd"></span><span class="cursor">|</span></p>
+          <p class="t-output" id="typed-output"></p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="apropos" class="section">
+    <div class="container">
+      <div class="section-label">01 — À propos</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>Qui suis-je ?</h2>
+          <p>
+            Je suis étudiant en BTS SIO option SISR, avec un intérêt marqué pour
+            l'administration des systèmes Windows et Linux, la gestion de réseaux et la virtualisation.
+          </p>
+          <p>
+            En dehors des cours, je maintiens un <strong>homelab</strong> sur Proxmox où je reproduis
+            des environnements proches du monde professionnel : Active Directory, segmentation réseau,
+            supervision… C'est là que j'apprends vraiment.
+          </p>
+          <p>
+            J'ai également créé une petite entreprise d'achat-revente de véhicules, ce qui m'a appris
+            à gérer des contraintes concrètes, à être autonome et organisé.
+          </p>
+          <div class="about-tags">
+            <span>🖥️ Homelab Proxmox</span>
+            <span>📚 BTS SIO SISR</span>
+            <span>🔧 Autodidacte</span>
+            <span>📍 Paris</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="card-inner">
+            <div class="card-avatar">SM</div>
+            <p class="card-name">Samy Merabia</p>
+            <p class="card-role">Étudiant BTS SIO SISR</p>
+            <div class="card-divider"></div>
+            <ul class="card-info">
+              <li><span class="ci-label">Formation</span><span>BTS SIO SISR</span></li>
+              <li><span class="ci-label">Option</span><span>SISR</span></li>
+              <li><span class="ci-label">GitHub</span><a href="https://github.com/merabiasamy" target="_blank">merabiasamy</a></li>
+              <li><span class="ci-label">Statut</span><span class="badge-green">Open to work</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="competences" class="section section-alt">
+    <div class="container">
+      <div class="section-label">02 — Compétences</div>
+      <h2>Stack technique</h2>
+      <p class="section-sub">Ce que j'ai pratiqué en cours, en TP et sur mon homelab.</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-cat" data-reveal>
+          <div class="skill-cat-header">
+            <span class="skill-icon">🪟</span>
+            <h3>Systèmes Windows</h3>
+          </div>
+          <ul>
+            <li><span class="skill-name">Active Directory</span><div class="skill-bar"><div class="bar-fill" style="--w:70%"></div></div></li>
+            <li><span class="skill-name">Windows Server 2019/2022</span><div class="skill-bar"><div class="bar-fill" style="--w:65%"></div></div></li>
+            <li><span class="skill-name">PowerShell</span><div class="skill-bar"><div class="bar-fill" style="--w:55%"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-cat" data-reveal>
+          <div class="skill-cat-header">
+            <span class="skill-icon">🐧</span>
+            <h3>Linux</h3>
+          </div>
+          <ul>
+            <li><span class="skill-name">Ubuntu / Debian</span><div class="skill-bar"><div class="bar-fill" style="--w:68%"></div></div></li>
+            <li><span class="skill-name">Bash scripting</span><div class="skill-bar"><div class="bar-fill" style="--w:55%"></div></div></li>
+            <li><span class="skill-name">Services (SSH, Apache)</span><div class="skill-bar"><div class="bar-fill" style="--w:60%"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-cat" data-reveal>
+          <div class="skill-cat-header">
+            <span class="skill-icon">🌐</span>
+            <h3>Réseaux</h3>
+          </div>
+          <ul>
+            <li><span class="skill-name">VLAN / commutation</span><div class="skill-bar"><div class="bar-fill" style="--w:65%"></div></div></li>
+            <li><span class="skill-name">DHCP / DNS</span><div class="skill-bar"><div class="bar-fill" style="--w:72%"></div></div></li>
+            <li><span class="skill-name">Routage statique</span><div class="skill-bar"><div class="bar-fill" style="--w:50%"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-cat" data-reveal>
+          <div class="skill-cat-header">
+            <span class="skill-icon">⚙️</span>
+            <h3>Virtualisation</h3>
+          </div>
+          <ul>
+            <li><span class="skill-name">Proxmox VE</span><div class="skill-bar"><div class="bar-fill" style="--w:65%"></div></div></li>
+            <li><span class="skill-name">VMware Workstation</span><div class="skill-bar"><div class="bar-fill" style="--w:60%"></div></div></li>
+            <li><span class="skill-name">VirtualBox</span><div class="skill-bar"><div class="bar-fill" style="--w:75%"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-cat" data-reveal>
+          <div class="skill-cat-header">
+            <span class="skill-icon">🔒</span>
+            <h3>Cybersécurité (bases)</h3>
+          </div>
+          <ul>
+            <li><span class="skill-name">Pare-feu / règles ACL</span><div class="skill-bar"><div class="bar-fill" style="--w:50%"></div></div></li>
+            <li><span class="skill-name">Hardening basique</span><div class="skill-bar"><div class="bar-fill" style="--w:45%"></div></div></li>
+            <li><span class="skill-name">Wireshark / analyse trafic</span><div class="skill-bar"><div class="bar-fill" style="--w:48%"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-cat" data-reveal>
+          <div class="skill-cat-header">
+            <span class="skill-icon">📊</span>
+            <h3>Supervision & outils</h3>
+          </div>
+          <ul>
+            <li><span class="skill-name">Zabbix</span><div class="skill-bar"><div class="bar-fill" style="--w:52%"></div></div></li>
+            <li><span class="skill-name">Git / GitHub</span><div class="skill-bar"><div class="bar-fill" style="--w:60%"></div></div></li>
+            <li><span class="skill-name">Documentation (Markdown)</span><div class="skill-bar"><div class="bar-fill" style="--w:65%"></div></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets" class="section">
+    <div class="container">
+      <div class="section-label">03 — Projets</div>
+      <h2>Mes réalisations</h2>
+      <p class="section-sub">Projets réalisés en TP, en cours et sur mon homelab personnel.</p>
+
+      <div class="projects-grid">
+
+        <div class="project-card" data-reveal>
+          <div class="project-header">
+            <span class="project-tag">Active Directory</span>
+            <span class="project-env mono">Windows Server 2019</span>
+          </div>
+          <h3>Contrôleur de domaine AD</h3>
+          <p>Déploiement d'un contrôleur de domaine Active Directory sous Windows Server 2019. Configuration des GPO, création d'unités organisationnelles, gestion des utilisateurs et groupes. Réplication entre deux DC.</p>
+          <div class="project-stack">
+            <span>Windows Server</span><span>Active Directory</span><span>GPO</span><span>PowerShell</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal>
+          <div class="project-header">
+            <span class="project-tag">Réseau</span>
+            <span class="project-env mono">Packet Tracer / GNS3</span>
+          </div>
+          <h3>Segmentation réseau VLAN</h3>
+          <p>Mise en place d'une segmentation réseau avec VLANs sur switch Cisco (simulé). Séparation du trafic entre le VLAN Administration, le VLAN Utilisateurs et le VLAN Serveurs. Configuration du routage inter-VLAN.</p>
+          <div class="project-stack">
+            <span>VLAN</span><span>Cisco IOS</span><span>Trunk</span><span>Routage inter-VLAN</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal>
+          <div class="project-header">
+            <span class="project-tag">Services réseau</span>
+            <span class="project-env mono">Linux Debian</span>
+          </div>
+          <h3>Serveur DHCP + DNS</h3>
+          <p>Installation et configuration d'un serveur DHCP (isc-dhcp-server) et DNS (BIND9) sur Debian. Attribution d'adresses IP dynamiques par plage, résolution de noms interne pour le domaine lab.local.</p>
+          <div class="project-stack">
+            <span>Debian</span><span>BIND9</span><span>DHCP</span><span>Bash</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal>
+          <div class="project-header">
+            <span class="project-tag">Supervision</span>
+            <span class="project-env mono">Proxmox / Linux</span>
+          </div>
+          <h3>Supervision avec Zabbix</h3>
+          <p>Déploiement d'un serveur Zabbix sur VM Debian pour superviser les hôtes du homelab. Configuration d'agents, création de dashboards, mise en place d'alertes par seuil sur CPU, RAM et espace disque.</p>
+          <div class="project-stack">
+            <span>Zabbix</span><span>SNMP</span><span>Linux</span><span>Alertes</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal>
+          <div class="project-header">
+            <span class="project-tag">Virtualisation</span>
+            <span class="project-env mono">Proxmox VE</span>
+          </div>
+          <h3>Homelab Proxmox</h3>
+          <p>Mise en place d'un environnement de lab complet sous Proxmox VE sur un ancien PC de bureau. Hébergement de plusieurs VMs (Windows Server, Debian, pfSense). Gestion des snapshots et des ressources.</p>
+          <div class="project-stack">
+            <span>Proxmox</span><span>KVM</span><span>pfSense</span><span>Snapshots</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-reveal>
+          <div class="project-header">
+            <span class="project-tag">Script</span>
+            <span class="project-env mono">PowerShell / Bash</span>
+          </div>
+          <h3>Sauvegarde automatisée</h3>
+          <p>Script Bash de sauvegarde automatisée de dossiers critiques vers un partage réseau SMB. Rotation des sauvegardes sur 7 jours, log des opérations, notification par mail en cas d'erreur. Planification via cron.</p>
+          <div class="project-stack">
+            <span>Bash</span><span>cron</span><span>rsync</span><span>SMB</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-label">04 — Contact</div>
+      <h2>Me contacter</h2>
+      <p class="section-sub">Pour une alternance, un stage ou juste échanger sur l'IT.</p>
+      <div class="contact-grid">
+        <div class="contact-links">
+          <a href="mailto:merabia.samy@email.com" class="contact-item">
+            <span class="ci-icon">✉️</span>
+            <div>
+              <p class="ci-type">Email</p>
+              <p class="ci-val">merabia.samy@email.com</p>
+            </div>
+          </a>
+          <a href="https://github.com/merabiasamy" target="_blank" class="contact-item">
+            <span class="ci-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </span>
+            <div>
+              <p class="ci-type">GitHub</p>
+              <p class="ci-val">github.com/merabiasamy</p>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/merabiasamy" target="_blank" class="contact-item">
+            <span class="ci-icon">💼</span>
+            <div>
+              <p class="ci-type">LinkedIn</p>
+              <p class="ci-val">linkedin.com/in/merabiasamy</p>
+            </div>
+          </a>
+        </div>
+        <div class="contact-note">
+          <div class="terminal-small">
+            <div class="terminal-bar">
+              <span class="t-dot red"></span>
+              <span class="t-dot yellow"></span>
+              <span class="t-dot green"></span>
+              <span class="t-title">note.txt</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="t-comment"># Disponibilité</span></p>
+              <p>Je recherche une <span class="t-highlight">alternance</span> ou un</p>
+              <p><span class="t-highlight">stage</span> en administration</p>
+              <p>réseau / systèmes.</p>
+              <br>
+              <p><span class="t-comment"># Localisation</span></p>
+              <p>Paris & Île-de-France</p>
+              <br>
+              <p><span class="t-comment"># Réponse</span></p>
+              <p>Sous <span class="t-highlight">48h</span> en général 👍</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>Samy Merabia — BTS SIO SISR · <span class="mono">2025–2026</span></p>
+      <p class="footer-sub">Fait avec HTML / CSS / JS · Hébergé sur GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
